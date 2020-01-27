@@ -1,1 +1,1 @@
-<center>EOL Project. We appreciate for every you spent with us.</center>
+<center>EOL Project. We appreciate for every day you spent with us.</center>
